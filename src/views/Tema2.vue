@@ -220,7 +220,7 @@
               .col-lg-auto.order-2
                 img.d-none.d-lg-flex(src="@/assets/curso/tema1/img10.png", style="max-width: 150px").mx-auto
               .col-lg.order-1
-                p.mb-0 En el contexto empresarial, Rappi genera utilidad de tiempo mediante entregas rápidas, Amazon combina utilidad de lugar y tiempo a través de su red logística, y IKEA aporta utilidad de forma al ofrecer productos diseñados para ensamblaje por parte del cliente.
+                p.mb-0 En el contexto empresarial, Rappi genera utilidad de tiempo mediante entregas rápidas, Amazon combina utilidad de lugar y tiempo a través de su red logística, e IKEA aporta utilidad de forma al ofrecer productos diseñados para ensamblaje por parte del cliente.
 
       .container
         .row.justify-content-center.align-items-center.mb-4

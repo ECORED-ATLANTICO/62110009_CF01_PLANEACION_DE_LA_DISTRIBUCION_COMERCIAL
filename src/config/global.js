@@ -2,7 +2,7 @@ export default {
   global: {
     Name: 'Principios de la distribución comercial',
     Description:
-      'El componente formativo Principios de la distribución comercial aborda los procesos relacionados con la planificación y gestión de la distribución de productos, incluyendo canales, intermediarios, logística y estrategias de comercialización. Analiza elementos como la selección de canales, acuerdos comerciales, con el propósito de optimizar la cobertura del mercado y garantizar la disponibilidad eficiente del producto.',
+      'El componente formativo Principios de la distribución comercial aborda los procesos relacionados con la planificación y gestión de la distribución de productos, incluyendo canales, intermediarios, logística y estrategias de comercialización. Analiza elementos como la selección de canales y acuerdos comerciales, con el propósito de optimizar la cobertura del mercado y garantizar la disponibilidad eficiente del producto.',
     imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
     imagenesDecorativasBanner: [

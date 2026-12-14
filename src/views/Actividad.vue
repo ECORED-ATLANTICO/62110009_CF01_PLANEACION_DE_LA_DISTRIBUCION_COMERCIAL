@@ -182,12 +182,12 @@ export default {
               id: 'b',
               texto:
                 'Garantizar que el producto llegue al cliente en las condiciones adecuadas de lugar y tiempo.',
-              esCorrecta: true,
+              esCorrecta: false,
             },
             {
               id: 'c',
               texto: 'Diseñar campañas publicitarias para aumentar las ventas.',
-              esCorrecta: false,
+              esCorrecta: true,
             },
             {
               id: 'd',
